@@ -107,83 +107,12 @@ algorithms, and AI-integrated product engineering.
 
 ## ⟢ Featured Projects
 
-<details>
-<summary><b>:green_square: SHAAAA — Multi-Page Business Website</b></summary>
-<br/>
-
-Professional multi-page freelance website built for a local beauty parlour business, featuring a custom coverflow 3D carousel, fullscreen desktop lightbox, and a mobile-native bottom drawer modal gallery experience.
-
-| Category | Detail |
-|---|---|
-| **Stack** | HTML, CSS, JavaScript |
-| **Scale** | Multi-page production site for live business use |
-| **Performance** | Optimized carousel with resize-aware rendering, fixed autoplay reliability |
-| **Security** | Client-side input sanitization, static asset hardening |
-| **Impact** | Delivered a fully functional client-facing product used for real business acquisition |
-| **Repository** | [View Repository](https://github.com/AbhishekAmarvalli) |
-
-Engineered end-to-end — from responsive layout architecture to fixing critical UX bugs like broken autoplay, hardcoded card widths, and missing resize handlers, culminating in a polished coverflow gallery experience across devices.
-
-</details>
-
-<details>
-<summary><b>:green_square: Pixel Battle Arena — Win32 Turn-Based RPG Engine</b></summary>
-<br/>
-
-A native Windows turn-based RPG built from scratch in C++ using Win32 GDI/GDI+, featuring full-screen painted scene backdrops, animated GIF integration, and a custom breathing animation system for dynamic visual feedback.
-
-| Category | Detail |
-|---|---|
-| **Stack** | C++, Win32 API, GDI/GDI+ |
-| **Scale** | Standalone native desktop application |
-| **Performance** | Custom render loop with animation frame management |
-| **Security** | Resolved linker-level vulnerabilities (GUID_NULL, NOMINMAX conflicts) |
-| **Impact** | Demonstrated low-level systems programming and native graphics engineering |
-| **Repository** | [View Repository](https://github.com/AbhishekAmarvalli) |
-
-Solved deep systems-level challenges including GUID_NULL linker errors, NOMINMAX redefinition conflicts, and objidl.h dependency resolution while building a custom animation and rendering pipeline.
-
-</details>
-
-<details>
-<summary><b>:green_square: NGO Darpan Data Pipeline — Automated Web Scraper</b></summary>
-<br/>
-
-A Python-based Selenium automation pipeline designed to extract structured NGO data across Telangana districts from a captcha-protected, SPA-based government portal.
-
-| Category | Detail |
-|---|---|
-| **Stack** | Python, Selenium |
-| **Scale** | District-wide data extraction across a government SPA portal |
-| **Performance** | Hybrid manual-pagination strategy to bypass SPA/captcha constraints |
-| **Security** | Respectful rate-limited scraping architecture |
-| **Impact** | Enabled structured, analyzable NGO datasets from an unstructured public source |
-| **Repository** | [View Repository](https://github.com/AbhishekAmarvalli) |
-
-Engineered around real-world constraints — captcha protection and single-page application rendering — by designing a hybrid automation-and-manual workflow to reliably extract data at scale.
-
-</details>
-
-<details>
-<summary><b>:green_square: Ganpat Physics PYQ Analyzer — Automated Study Report Generator</b></summary>
-<br/>
-
-A Python data pipeline that analyzed a decade of Physics previous-year question papers (2015–2025) and auto-generated a prioritized, exam-ready study PDF.
-
-| Category | Detail |
-|---|---|
-| **Stack** | Python, ReportLab |
-| **Scale** | 10-year academic dataset analysis |
-| **Performance** | Automated frequency-based topic prioritization |
-| **Security** | N/A — offline data processing pipeline |
-| **Impact** | Produced a high-utility, exam-optimized study resource used directly for exam prep |
-| **Repository** | [View Repository](https://github.com/AbhishekAmarvalli) |
-
-Applied data analysis to identify high-yield exam topics such as the Doppler Effect, Optical Fibers, and Semiconductors, then auto-generated a polished, distributable PDF report.
-
-</details>
-
-<br/>
+- **[SplitEase](https://github.com/AbhishekAmarvalli/Splitwise)**: group expense tracker with settlements (React, Node.js, PostgreSQL). [Live](https://splitease-red.vercel.app)
+- **[ER Diagram Studio](https://github.com/AbhishekAmarvalli/er-diagram-editor)**: free-form ER and UML editor for desktop and browser.
+- **[SatQuery AI](https://github.com/AbhishekAmarvalli/SatQuery_Ai)**: ask questions about satellite imagery in plain language. Smart India Hackathon 2026.
+- **[CycloneShield](https://github.com/AbhishekAmarvalli/cyclonesheild)**: cyclone risk and response prototype using Gemini.
+- **[Quantum Playground](https://github.com/AbhishekAmarvalli/quantum-playground)**: build quantum circuits in the browser. [Live](https://quantumplayground.vercel.app)
+- **[StudSem](https://github.com/AbhishekAmarvalli/StudSem)**: exam preparation workflow (LangGraph, Gemini).
 
 ## ⟢ Experience
 
