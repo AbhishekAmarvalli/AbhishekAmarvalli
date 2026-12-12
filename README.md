@@ -51,7 +51,8 @@ console and Win32 editions).
 ## How I work
 
 - **Testing and CI first.** SplitEase runs Jest against a real PostgreSQL service on every
-  push; StudSem and ER Diagram Studio have their own suites. Each README says how to run them.
+  push; ER Diagram Studio, StudSem and CycloneShield each run their own suite in GitHub Actions.
+  Each README says how to run the tests locally.
 - **Small commits.** One change per commit, messages that explain the why.
 - **Honest scope.** A project README states what works, what is simulated, and what is left out.
 - **AI-assisted tooling.** Some of this work was built with AI coding assistants. I choose the
