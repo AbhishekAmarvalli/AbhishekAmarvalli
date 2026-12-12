@@ -39,7 +39,7 @@ buzzwords.
 | [ER Diagram Studio](https://github.com/AbhishekAmarvalli/er-diagram-editor) | Free-form ER/UML editor for Windows, macOS and Linux with MySQL DDL export | React 19, React Flow 12, Zustand, Tauri 2 | Solo. Editor, inspectors, export pipeline, releases |
 | [StudSem](https://github.com/AbhishekAmarvalli/StudSem) | Exam-preparation workflow that turns a syllabus into a study plan and predicted questions | Python, LangGraph, Gemini | Solo. Graph workflow, exporters, tests |
 | [SatQuery AI](https://github.com/AbhishekAmarvalli/SatQuery_Ai) | Ask a satellite-imagery question in plain language and see the answer on a map | Vision-language models, JavaScript | Team OrbitMinds (SIH 2026). I built the prompt and LLM pipeline that routes a query to a sensor and converts the answer into map highlights |
-| [CycloneShield](https://github.com/AbhishekAmarvalli/cyclonesheild) | Cyclone risk prototype: track forecast vs. real incident, plus a Gemini-drafted advisory | JavaScript, Gemini | Team hackathon build. Front end and advisory flow |
+| [CycloneShield](https://github.com/AbhishekAmarvalli/cyclonesheild) | Cyclone risk prototype: track forecast vs. real incident, plus a Gemini-drafted advisory | JavaScript, Gemini | Team hackathon build (QodeRed); shared codebase |
 | [Level Up](https://github.com/AbhishekAmarvalli/level-up-android) · [APK](https://github.com/AbhishekAmarvalli/level-up-android/releases) | Native Android habit, roadmap and speaking-practice app | Kotlin, Jetpack Compose, CameraX | Solo. App, widgets, Drive backup, release build |
 
 Smaller things: [Quantum Playground](https://github.com/AbhishekAmarvalli/quantum-playground)
