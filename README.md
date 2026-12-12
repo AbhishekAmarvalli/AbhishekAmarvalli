@@ -1,284 +1,130 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/matrix-header (1).svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/matrix-header.svg" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=39FF6A&center=true&vCenter=true&width=600&lines=Building+scalable+full-stack+systems;Engineering+AI-powered+products;Turning+ideas+into+production-grade+code" alt="Typing SVG" />
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=39FF6A&center=true&vCenter=true&width=620&lines=Full-stack+development;Backend+systems+and+APIs;AI-integrated+products;Shipping+things+that+run" alt="Typing SVG" />
 
 ![Academic](https://img.shields.io/badge/B.Tech-Computer%20Science%20%26%20Engineering-145A32?style=flat-square&labelColor=1a1a2e)
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-145A32?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1E8449?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-amarvalli-597408371/)
 [![Email](https://img.shields.io/badge/Email-27AE60?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekamarvalli@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbhishekAmarvalli)
 
-<br/>
-
 ![Profile Views](https://komarev.com/ghpvc/?username=AbhishekAmarvalli&color=27AE60&style=flat-square&label=Profile+Views)
 ![Followers](https://img.shields.io/github/followers/AbhishekAmarvalli?color=1E8449&style=flat-square&label=Followers)
-![Stars](https://img.shields.io/github/stars/AbhishekAmarvalli?color=145A32&style=flat-square&label=Stars)
 
 </div>
 
-<br/>
+## About
 
-## ⟢ About
+Second-year Computer Science & Engineering student at Ganpat University, Institute of
+Computer Technology.
 
-```
-I'm Abhishek Amarvalli — a second-year Computer Science & Engineering student
-at Ganpat University, Institute of Computer Technology, building production-
-grade software with a focus on full-stack systems, backend architecture, and
-applied AI/ML.
+I build full-stack applications end to end: React clients, Node.js APIs, PostgreSQL schemas,
+and the deployment that puts them online. Recent work includes a group expense tracker with
+real-time settlement, a desktop ER diagram editor that exports MySQL DDL, and an Android habit
+app with widgets and camera-based speaking practice.
 
-My work spans building performant web applications, engineering scalable
-backend services with Node.js, and shipping real products for local
-businesses and hackathon tracks. I approach engineering with a product
-mindset — writing code that is maintainable, tested, and built to scale
-beyond a prototype.
+What I care about in a project: a clear data model, tests that run in CI, installers or live
+URLs a stranger can actually use, and a README that explains the trade-offs instead of listing
+buzzwords.
 
-Currently deepening my expertise in backend systems, data structures &
-algorithms, and AI-integrated product engineering.
-```
+**Open to:** software engineering internships, backend/full-stack roles, and open-source work.
 
-**◆ Open To:** Software Engineering Internships · Full Stack Development Roles · AI/ML Collaboration · Open Source Contribution
+## Featured projects
 
-<br/>
+| Project | What it is | Stack | My role |
+| --- | --- | --- | --- |
+| [SplitEase](https://github.com/AbhishekAmarvalli/Splitwise) · [live](https://splitease-red.vercel.app) | Group expense tracker that nets balances and settles a group in at most *n − 1* transfers | React, Express, PostgreSQL, Socket.IO, JWT | Solo. Schema, debt-simplification algorithm, API, CI |
+| [ER Diagram Studio](https://github.com/AbhishekAmarvalli/er-diagram-editor) | Free-form ER/UML editor for Windows, macOS and Linux with MySQL DDL export | React 19, React Flow 12, Zustand, Tauri 2 | Solo. Editor, inspectors, export pipeline, releases |
+| [StudSem](https://github.com/AbhishekAmarvalli/StudSem) | Exam-preparation workflow that turns a syllabus into a study plan and predicted questions | Python, LangGraph, Gemini | Solo. Graph workflow, exporters, tests |
+| [SatQuery AI](https://github.com/AbhishekAmarvalli/SatQuery_Ai) | Ask a satellite-imagery question in plain language and see the answer on a map | Vision-language models, JavaScript | Team OrbitMinds (SIH 2026). I built the prompt and LLM pipeline that routes a query to a sensor and converts the answer into map highlights |
+| [CycloneShield](https://github.com/AbhishekAmarvalli/cyclonesheild) | Cyclone risk prototype: track forecast vs. real incident, plus a Gemini-drafted advisory | JavaScript, Gemini | Team hackathon build. Front end and advisory flow |
+| [Level Up](https://github.com/AbhishekAmarvalli/level-up-android) · [APK](https://github.com/AbhishekAmarvalli/level-up-android/releases) | Native Android habit, roadmap and speaking-practice app | Kotlin, Jetpack Compose, CameraX | Solo. App, widgets, Drive backup, release build |
 
-## ⟢ Tech Stack
+Smaller things: [Quantum Playground](https://github.com/AbhishekAmarvalli/quantum-playground)
+(browser circuit builder, [live](https://quantumplayground.vercel.app)),
+[Ashen Warden](https://github.com/AbhishekAmarvalli/Ashen_warden_cli) (turn-based CLI game), and
+[Battle Game](https://github.com/AbhishekAmarvalli/battle_game) (a C++ OOP course project in
+console and Win32 editions).
 
+## How I work
 
-<div align="center">
-<table width="100%">
-  <tr>
-    <td align="center" width="34%" rowspan="2">
-      <br/>
-      <b>Languages</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=cpp,c,py,js,java,html,css" />
-      <br/><br/>
-    </td>
-    <td align="center" width="33%">
-      <br/>
-      <b>Frontend</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
-      <br/><br/>
-    </td>
-    <td align="center" width="33%">
-      <br/>
-      <b>Backend & Databases</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb" />
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <br/>
-      <b>Cloud, DevOps & Tooling</b>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma" />
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-</div>
-<br/>
-<br/>
+- **Testing and CI first.** SplitEase runs Jest against a real PostgreSQL service on every
+  push; StudSem and ER Diagram Studio have their own suites. Each README says how to run them.
+- **Small commits.** One change per commit, messages that explain the why.
+- **Honest scope.** A project README states what works, what is simulated, and what is left out.
+- **AI-assisted tooling.** Some of this work was built with AI coding assistants. I choose the
+  architecture, review the diffs, run the builds and tests, and keep what I can explain and
+  maintain — that is the standard the projects are held to.
 
-## ⟢ AI / ML Expertise
+## Tech
 
 <div align="center">
 
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| **Applied AI Integration** | 🟢🟢🟢⚪⚪ | Integrating LLM-powered features into full-stack applications |
-| **Data Scraping & Processing** | 🟢🟢🟢🟢⚪ | Selenium-based automated data pipelines with hybrid pagination handling |
-| **Prompt Engineering** | 🟢🟢🟢⚪⚪ | Structuring AI workflows for product-focused use cases |
-| **Applied Data Analysis** | 🟢🟢🟢⚪⚪ | PDF/report generation pipelines using Python (ReportLab) |
-| **Backend for AI Systems** | 🟢🟢⚪⚪⚪ | Building API layers to serve AI-driven features |
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,java,kotlin,react,nodejs,express,postgres,mysql,tailwind,git,github,linux" alt="C++, C, Python, JavaScript, Java, Kotlin, React, Node.js, Express, PostgreSQL, MySQL, Tailwind, Git, GitHub, Linux" />
 
 </div>
 
-<br/>
+Comfortable with: TypeScript/JavaScript, Python, C++ and Kotlin · React and Vite ·
+Node/Express REST APIs · PostgreSQL and MySQL schema design · JWT/bcrypt authentication ·
+Jest and Vitest · GitHub Actions · Tauri and Gradle packaging.
 
-## ⟢ Featured Projects
+## Experience
 
-- **[SplitEase](https://github.com/AbhishekAmarvalli/Splitwise)**: group expense tracker with settlements (React, Node.js, PostgreSQL). [Live](https://splitease-red.vercel.app)
-- **[ER Diagram Studio](https://github.com/AbhishekAmarvalli/er-diagram-editor)**: free-form ER and UML editor for desktop and browser.
-- **[SatQuery AI](https://github.com/AbhishekAmarvalli/SatQuery_Ai)**: ask questions about satellite imagery in plain language. Smart India Hackathon 2026.
-- **[CycloneShield](https://github.com/AbhishekAmarvalli/cyclonesheild)**: cyclone risk and response prototype using Gemini.
-- **[Quantum Playground](https://github.com/AbhishekAmarvalli/quantum-playground)**: build quantum circuits in the browser. [Live](https://quantumplayground.vercel.app)
-- **[StudSem](https://github.com/AbhishekAmarvalli/StudSem)**: exam preparation workflow (LangGraph, Gemini).
+**Robotics workshop — MIT Scratch & Arduino integration** · 1-day workshop
 
-## ⟢ Experience
+Translated block-based Scratch logic into C/C++ uploaded to an Arduino, and built a
+light-sensor car whose behaviour changed with ambient light.
 
-**Robotics Workshop Participant**
-**MIT Scratch & Arduino Integration**
-`1-Day Workshop`
+**Volunteer — societal internship** · Rajeswari Foundation, Hyderabad · 15-day placement
 
-Completed a hands-on robotics workshop covering block-based programming logic in MIT's Scratch, then translated that logic into embedded C/C++ code uploaded to an Arduino to build a light-sensor-integrated car.
+On-ground volunteering and a documented report of the outcomes using LaTeX and Word.
 
-- Learned foundational robotics and embedded logic using MIT's Scratch visual programming environment
-- Converted block-based logic into Arduino-compatible code and uploaded it to the microcontroller
-- Built and calibrated a light-sensor-integrated car capable of responding to ambient light conditions
+## Certifications
 
-`Arduino` `Embedded Systems` `MIT Scratch` `Sensors` `Robotics`
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/aws-card.svg" width="80" alt="AWS"/>
+  <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/oracle-card.svg" width="80" alt="Oracle"/>
+  <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/nptel-card.svg" width="80" alt="NPTEL"/>
+  <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/cisco-card.svg" width="80" alt="Cisco"/>
+  <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/redhat-card.svg" width="80" alt="Red Hat"/>
+</div>
 
-<br/>
+## Coding profiles
 
-**Volunteer — Societal Internship**
-**Rajeswari Foundation, Hyderabad**
-`15-Day Placement`
+<div align="center">
+  <a href="https://leetcode.com/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/leetcode-matrix-card.svg" width="160" alt="LeetCode"/></a>
+  <a href="https://geeksforgeeks.org/user/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/gfg-matrix-card.svg" width="160" alt="GeeksforGeeks"/></a>
+  <a href="https://hackerrank.com/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/hackerrank-matrix-card.svg" width="160" alt="HackerRank"/></a>
+  <a href="https://codechef.com/users/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/codechef-matrix-card.svg" width="160" alt="CodeChef"/></a>
+</div>
 
-Completed a structured societal internship focused on community engagement and volunteer coordination, culminating in a professionally documented report.
-
-- Volunteered on-ground with foundation initiatives over a 15-day placement
-- Authored a comprehensive internship report using LaTeX and Word
-- Documented outcomes, learnings, and community impact in a professional format
-
-`Documentation` `LaTeX` `Community Engagement` `Report Writing`
-
-<br/>
-
-## ⟢ Achievements
+## GitHub
 
 <div align="center">
 
-| Recognition | Details |
-|---|---|
-| 🏆 Client Project Delivery | Delivered a live, production multi-page business website (SHAAAA) |
-| 🏆 Systems Programming | Built a native Win32 C++ RPG engine with custom rendering pipeline |
+<img src="https://github-readme-stats-fast.vercel.app/api?username=AbhishekAmarvalli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39FF6A&icon_color=27AE60&text_color=C9D1D9" width="49%" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com/?user=AbhishekAmarvalli&theme=tokyonight&hide_border=true&background=0D1117&ring=27AE60&fire=39FF6A" width="49%" alt="Contribution streak"/>
+
+<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
 </div>
 
-<br/>
-
-## ⟢ Certifications
-
-
-<div align="center">
-      <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/aws-card.svg" width="80"/>
-      <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/oracle-card.svg" width="80"/>
-      <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/nptel-card.svg" width="80"/>
-      <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/cisco-card.svg" width="80"/>
-      <img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/redhat-card.svg" width="80"/>
-
-
-</div>
-<br/>
-<br/>
-
-## ⟢ Coding Profiles
-<div align="center">
-<table cellpadding="10" cellspacing="0" border="0">
-  <tr>
-    <td align="center">
-      <a href="https://leetcode.com/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/leetcode-matrix-card.svg" width="160"/></a>
-    </td>
-    <td align="center">
-      <a href="https://geeksforgeeks.org/user/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/gfg-matrix-card.svg" width="160"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://hackerrank.com/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/hackerrank-matrix-card.svg" width="160"/></a>
-    </td>
-    <td align="center">
-      <a href="https://codechef.com/users/AbhishekAmarvalli"><img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/codechef-matrix-card.svg" width="160"/></a>
-    </td>
-  </tr>
-</table>
-</div>
-<br/>
-
-## ⟢ GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=AbhishekAmarvalli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39FF6A&icon_color=27AE60&text_color=C9D1D9&ring_color=1E8449" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AbhishekAmarvalli&theme=tokyonight&hide_border=true&background=0D1117&ring=27AE60&fire=39FF6A&currStreakLabel=39FF6A" width="49%"/>
-
-<br/>
-
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AbhishekAmarvalli&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39FF6A&text_color=C9D1D9" width="49%"/>
-
-</div>
-
-<br/>
-
-## ⟢ GitHub Trophies
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/profile-trophy.svg" width="100%"/>
-
-</div>
-
-<br/>
-
-## ⟢ Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekAmarvalli&theme=react-dark&hide_border=true&bg_color=0D1117&color=39FF6A&line=27AE60&point=00FF41" width="100%"/>
-
-</div>
-
-<br/>
-
-## ⟢ Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-<br/>
-
-## ⟢ Current Focus
+## Current focus
 
 ```yaml
 current_focus:
-  learning:
-    - Node.js & Backend System Design
-    - Data Structures & Algorithms
-    - AI-Integrated Product Engineering
-  building:
-    - Personal Portfolio (Glassmorphic UI, Dark/Light Mode)
-    - Full-Stack Client Projects
-  exploring:
-    - LLM-Powered Application Architecture
-    - Cloud Deployment & DevOps Fundamentals
-  open_to:
-    - Software Engineering Internships
-    - Full Stack / Backend Roles
-    - Open Source Collaboration
+  learning: [backend system design, databases, data structures and algorithms]
+  building: [SplitEase, ER Diagram Studio, StudSem]
+  open_to: [software engineering internships, backend and full-stack roles]
 ```
-
-<br/>
-
-## ⟢ Connect
 
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Gmail-145A32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekamarvalli@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1E8449?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-amarvalli-597408371/)
-[![GitHub](https://img.shields.io/badge/GitHub-27AE60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbhishekAmarvalli)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2ECC71?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
 
-</div>
-
-<br/>
-
-<div align="center">
-
-
-
-<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/matrix-footer.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/AbhishekAmarvalli/AbhishekAmarvalli/main/matrix-footer.svg" width="100%" alt=""/>
 
 </div>
